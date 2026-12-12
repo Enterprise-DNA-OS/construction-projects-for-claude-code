@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This pack has moved to [Business OS](https://github.com/Enterprise-DNA-OS/business-os).** The latest version lives at [packs/construction-projects](https://github.com/Enterprise-DNA-OS/business-os/tree/main/packs/construction-projects), next to 14 other industries. Start it with `npx github:Enterprise-DNA-OS/business-os new construction-projects`. This repo is archived.
+
 <h1 align="center">Construction Projects for Claude Code</h1>
 
 <p align="center">
